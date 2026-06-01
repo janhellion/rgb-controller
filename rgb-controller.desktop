@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=RGB Controller
+Comment=Control addressable RGB LEDs (cooler, case logo, mouse)
+Icon=preferences-system
+Exec=python3 /home/janhellion/projects/rgb-controller/rgb-controller.py
+Terminal=false
+Categories=Settings;Hardware;GTK;
+StartupNotify=false
+X-KDE-StartupNotify=false

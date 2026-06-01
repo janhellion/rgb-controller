@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+rgb-config.json
+.hermes-setup/
+screenshots/

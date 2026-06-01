@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KCModule
+Name=RGB Controller
+Comment=Control addressable RGB LEDs (cooler, case logo, mouse)
+Icon=preferences-system
+Exec=python3 /home/janhellion/projects/rgb-controller/rgb-controller.py
+X-KDE-Library=kf6/kcm_rgbcontroller
+X-KDE-ParentComponents=kcm_rgbcontroller
+X-KDE-SystemSettingsCategory=Hardware
+X-KDE-SystemSettingsSubCategory=RGB Lighting
+X-KDE-Weight=50
